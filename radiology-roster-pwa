@@ -1,0 +1,8 @@
+cd /path/to/radiology-roster-pwa
+git init -b main
+git add .
+git commit -m "İlk commit: PWA + FastAPI rota motoru"
+
+git remote add origin https://github.com/Yegirman/radiology-roster-pwa.git
+
+git push -u origin main
